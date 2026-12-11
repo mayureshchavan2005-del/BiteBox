@@ -1,0 +1,677 @@
+*{
+    margin: 0;
+ 
+    padding: 0;
+ 
+    box-sizing: border-box;
+ 
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Website Header */
+header
+ {
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 2px solid #e5e5e5;
+}
+/* Website Logo */
+.logo{
+ 
+    width: 170px;
+ 
+    height: auto;
+ 
+}
+ /* Navigation */
+nav a{
+    text-decoration: none;
+    color: #333333;
+    font-size: 18px;
+    font-weight:600px;
+    margin: 0 15px;
+}
+nav a:hover{
+    color:#ff6b00;
+    text-decoration: underline;
+
+}
+/* Home Hero */
+#home-hero
+{
+    background-image:url("../assets/images/home-hero-banner.jpeg");
+    background-repeat: no-repeat;
+ 
+    background-position: center;
+ 
+    background-size: cover;
+ 
+    height: 650px;
+ 
+    padding: 55px 80px;
+}
+#home-hero h1{
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 53px;
+    font-weight: 800;
+    line-height: 58px;
+    width: 650px;
+    margin-bottom: 20px;
+}
+
+#home-hero h1 span{
+    color:#F5A300;
+}
+
+#home-hero p{
+    color: white;
+    font-size:18px;
+    line-height:28px;
+    width: 420px;
+    margin-bottom: 35px;
+
+}
+/* Hero Buttons */
+.hero-buttons{
+    margin-top: 25px;
+}
+.home-buttons a{
+    color:  white;
+    display: inline-block;
+    min-width: 100px;
+    padding: 5px 120px;
+    text-align: left;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+ 
+.order-btn{
+    background-color: #E53935;
+ 
+    color: white;
+ 
+    margin-right: 15px;
+}
+.menu-btn{
+ 
+    background-color: #FF8C00;
+ 
+    color: white;
+
+    margin-right: 15px;
+ 
+}
+.order-btn:hover{
+ 
+    background-color: #D32F2F;
+ 
+}
+ 
+.menu-btn:hover{
+ 
+    background-color: #D32F2F;
+ 
+    color: white;
+ 
+}
+ /* Menu hero*/
+#menu-hero{
+    background-image: url("../assets/images/menu-hero-banner.jpeg");
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-size: cover;
+
+    height: 320px;
+    text-align: center;
+    padding-top: 65px;
+}
+#menu-hero h1{
+    font-family: "Great Vibes", cursive;
+   font-size:56px;
+   line-height:60px;
+
+    font-weight: 400;
+
+    color: white;
+
+    text-align: center;
+
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+
+    margin-bottom: 10px;
+}
+
+#menu-hero p{
+    color: white;
+
+    font-size: 20px;
+
+    line-height: 34px;
+
+    width: 700px;
+
+    text-align: center;
+
+    margin: 0 auto 35px;
+}
+/* Browse Categories Section */
+
+#categories{
+
+    background-color: #ffffff;
+
+    padding: 60px 80px;
+
+    text-align: center;
+
+}
+#categories h2{
+    font-size: 40px;
+
+    font-weight: 700;
+
+    color: #222222;
+
+    margin-bottom: 50px;
+
+    position: relative;
+
+    display: inline-block;
+}
+#categories h2{
+    font-size: 40px;
+
+    font-weight: 700;
+
+    color: #222222;
+
+    margin-bottom: 50px;
+
+    position: relative;
+
+    display: inline-block;
+}
+/* Contact Hero */
+#contact-hero{
+    background-image: url("../assets/images/contact-hero-banner.jpeg");
+ 
+    background-repeat: no-repeat;
+ 
+    background-position: 100% 80%;
+ 
+    background-size: cover;
+ 
+    height: 320px;
+ 
+    padding: 60px 80px;
+ 
+    text-align: left;
+}
+#contact-hero h2{
+    color: #ffffff;
+ 
+    font-size: 52px;
+ 
+    font-weight: 700;
+ 
+    margin-bottom: 10px;
+}
+ 
+#contact-hero h2 span{
+ 
+    color: #ff6b00;
+ 
+}
+/* Contact Hero Subtitle */
+#contact-hero h3{
+ 
+    color: #ffffff;
+ 
+    font-size: 24px;
+ 
+    font-weight: 500;
+ 
+    margin-bottom: 20px;
+ 
+}
+	
+#contact-hero hr{
+    width: 70px;
+ 
+    height: 4px;
+ 
+    background-color: #ff6b00;
+ 
+    border: none;
+ 
+    border-radius: 10px;
+ 
+    margin-bottom: 25px;
+}
+/* Contact Hero Description */
+ 
+#contact-hero p{
+ 
+    color: #ffffff;
+ 
+    font-size: 18px;
+ 
+    line-height: 30px;
+ 
+    width: 460px;
+ 
+}
+ /* About Hero Description */
+#about-hero{
+    background-image: url("../assets/images/about-hero-banner.jpeg");
+    
+    color: white;
+
+    background-repeat: no-repeat;
+ 
+    background-position: center;
+ 
+    background-size: cover;
+ 
+    height: 320px;
+ 
+    padding: 60px 80px;
+ 
+    text-align: left;
+}
+#about-hero h2{
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 54px;
+    margin-bottom: 10px;
+}
+/* About Highlight */
+#about-hero h2 span{
+    font-family: "Allura", cursive;
+    color: #ff6b00;
+    font-size: 62px;
+    font-weight: 400;
+}
+/* About Hero Subtitle */
+ 
+#about-hero p{
+ 
+    color: #ffffff;
+ 
+    font-size: 22px;
+ 
+    font-weight: 400;
+ 
+    margin-bottom: 18px;
+ 
+}
+#cart-hero{
+    background-image: url("../assets/images/cart-herobanner.jfif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 520px;
+    width: 60px 60px;
+    text-align: center;
+
+}
+#cart-hero h1{
+    color:#ffffff;
+    font-family: "Lobstar",cursive;
+    font-size: 58px;
+    font-weight: 400;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+    margin-left: 150px;
+}
+#cart-hero p{
+    color:#ffffff;
+    font-size: 16px;
+    line-height: 30px;
+    width:720px;
+    margin: 0 70px;
+}
+/* <!-------Features-----------!>*/
+#features{
+    background-color:#ffffff;
+    padding:45px 25px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+/* Section Heading */
+#features h2{
+     width:100%;
+     text-align: center;
+     font-size: 43px;
+     font-weight: 700;
+     color: #222222;
+     margin-bottom: 44px;
+     position: relative;
+}
+#features h2::after{
+    content:"";
+    display:block;
+    width: 70px;
+    height:3px;
+    background-color:#ff6b00;
+    margin:10px auto 0;
+}
+/* Feature article */
+#features article{
+    width:300px;
+ padding:0 15px;
+    display:flex;
+    align-items:center;
+    border-right:1px solid #e5e5e5;
+}
+
+#features article:last-child{
+    border-right:none;
+}
+
+/* Feature Icon */
+
+#features article img{
+    width:55px;
+    height:55px;
+    margin-right:20px;
+    flex-shrink:0;
+}
+/* Feature Content */
+
+#features article div{
+    flex:1;
+}
+
+/* feature title */
+#features article h3{
+    font-size:18px;
+    font-weight:700;
+    color:#000000;
+    margin-bottom:6px;
+}
+
+/* Feature Description */
+#features article p{
+    font-size:16px;
+    color:#3a3939;
+    line-height:21px;
+    margin:0;
+}
+
+#popular-dishes{
+    background-color: #ffffff;
+    padding: 60px 30px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+
+}
+/* Section Heading */
+#popular-dishes h2{
+    width:100%;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color:#222222;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+ 
+ 
+#popular-dishes h2{
+    width:100%;
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#222222;
+    margin-bottom:22px;
+    position:relative;
+}
+#popular-dishes h2::after{
+    content:"";
+    display:block;
+    width:70px;
+    height:3px;
+    background-color:#ff6b00;
+    margin:10px auto 0;
+}
+
+/* Dish Card */
+
+#popular-dishes article{
+    width:225px;
+    background-color:#ffffff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 3px 12px rgba(0,0,0,0.12);
+}
+
+/* Food Image */
+
+#popular-dishes article img{
+    width:100%;
+    height:135px;
+    object-fit:cover;
+    display:block;
+}
+
+/* Dish Name */
+
+#popular-dishes article h3{
+    font-size:18px;
+    font-weight:700;
+    color:#222222;
+    margin:10px 12px 6px;
+}
+/* Rating & Price */
+
+#popular-dishes .details{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 12px 10px;
+}
+
+/* Ratings */
+
+#popular-dishes .ratings{
+    color:#f5b301;
+    font-size:18px;
+    font-weight:600;
+    margin:0;
+}
+
+/* Review Count */
+#popular-dishes .ratings small{
+    color:#666666;
+    font-size:12px;
+}
+
+/* Price */
+#popular-dishes .price{
+    color:#f44336;
+    font-size:20px;
+    font-weight:700;
+    margin:0;
+}
+/* Hover Effect */
+#popular-dishes article:hover{
+    box-shadow:0 8px 22px rgba(0,0,0,0.18);
+}
+#offer{
+    width:95%;
+    height:250px;
+    margin:50px auto;
+    padding:40px 55px;
+    box-sizing:border-box;
+    background-image:url("../assets/images/offer-banner.jpeg");
+    background-repeat:no-repeat;
+    background-size:100% 100%;
+    background-position:center;
+    border-radius:20px;
+
+}
+/* Offer Content */
+.offer-content{
+    width:38%;
+}
+/* Heading */
+.offer-content h2{
+    font-size:34px;
+    font-weight:800;
+    color:#ffffff;
+    line-height:1.15;
+    margin-bottom:15px;
+}
+.offer-content h2 span{
+    background:linear-gradient(180deg,#ffffff 0%,#fff9d8 25%,#ffe47a 55%,#ffc107 80%,#ff9800 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+}
+
+/* Description */
+.offer-content p{
+    font-size:18px;
+    color:#ffffff;
+    line-height:1.5;
+    margin-bottom:10px;
+}
+
+.offer-content strong{
+    color:#ffb400;
+}
+
+/* Button */
+.offer-content a{
+    display:inline-block;
+    margin-top:8px;
+    padding:12px 32px;
+    background:#ff3b30;
+    color:#ffffff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:600;
+
+ border-radius:8px;
+    width: 200px;
+    text-align: center;
+}
+
+.offer-content a:hover{
+    background-color: #D32F2F;
+}
+#reviews{
+    background:#ffffff;
+    padding:60px 30px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:22px;
+}
+
+/* Section Heading */
+
+#reviews h2{
+    width:100%;
+    text-align:center;
+    font-size:42px;
+    font-weight:700;
+    color:#222222;
+    margin-bottom:30px;
+    position:relative;
+}
+
+#reviews h2::after{
+    content:"";
+    display:block;
+    width:70px;
+    height:3px;
+    background:#ff6b00;
+    margin:10px auto 0;
+}
+/* Review Card */
+
+#reviews article{
+    width:330px;
+    background:#ffffff;
+    padding:22px 20px 18px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.12);
+    position:relative;
+}
+
+/* Quote Icon */
+
+#reviews article::before{
+    content:"❝";
+    position:absolute;
+    top:-14px;
+    left:18px;
+    font-size:42px;
+    color:#ff3b30;
+    background:#ffffff;
+    line-height:1;
+    padding:0 4px;
+}
+
+/* Review Text */
+
+#reviews article>p{
+    font-size:15px;
+    color:#444444;
+
+    line-height:22px;
+    margin:0 0 14px;
+}
+
+/* Customer Section */
+
+#reviews .customer{
+    display:flex;
+    align-items:center;
+}
+
+/* Customer Image */
+
+#reviews .customer img{
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:10px;
+}
+
+/* Customer Name */
+
+#reviews .customer h3{
+    font-size:17px;
+    font-weight:700;
+    color:#222222;
+    margin:0 0 4px;
+}
+
+/* Rating */
+
+#reviews .customer span{
+    color:#f5b301;
+    font-size:16px;
+}
+
+/* Hover Effect */
+
+#reviews article:hover{
+    box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+
