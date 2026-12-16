@@ -1,0 +1,197 @@
+/* =========================
+   COMMON CSS
+========================= */
+
+/* Global Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Website Header */
+header{
+    width:100%;
+    height:80px;
+    padding:0 60px;
+    background:black;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Website Logo */
+.logo{
+    width:170px;
+    height:50px;
+}
+
+/* Navigation */
+header nav{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+header nav a{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:80px;
+    padding:0 4px;
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    font-weight:500;
+    border-bottom:3px solid transparent;
+}
+
+header nav a:hover{
+    color:#ff6b00;
+}
+
+nav a.active{
+    color:#ff6b00;
+}
+
+/* Cart Icon */
+.cart-icon img{
+    display:block;
+    width:22px;
+    height:22px;
+}
+
+/* Footer */
+footer{
+    background:#111111;
+    color:#ffffff;
+    margin-top:70px;
+}
+
+/* Footer Layout */
+.footer-container{
+    width:90%;
+    margin:auto;
+    padding:45px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+/* Footer Columns */
+.footer-container section{
+    width:20%;
+    padding:0 22px;
+    border-right:1px solid rgba(255,255,255,.15);
+}
+
+.footer-container section:last-child{
+    border-right:none;
+}
+
+.footer-container section:first-child > img{
+    width:170px;
+    height:auto;
+    margin-bottom:18px;
+}
+
+.footer-container section:first-child p{
+    color:#cfcfcf;
+    font-size:15px;
+    line-height:26px;
+    margin-bottom:22px;
+}
+
+/* Social Icons */
+.footer-socials{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-socials a{
+    display:flex;
+}
+
+.footer-socials img{
+    width:34px;
+    height:34px;
+    transition:.3s;
+}
+
+/* Footer Headings */
+.footer-container h3{
+    font-size:18px;
+    font-weight:600;
+    color:#ffffff;
+    margin-bottom:20px;
+}
+
+/* Footer Links */
+.footer-container ul{
+    list-style:none;
+}
+
+.footer-container ul li{
+    margin-bottom:14px;
+}
+
+.footer-container ul li a{
+    color:#d4d4d4;
+    text-decoration:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+.footer-container ul li a:hover{
+    color:#ff6b00;
+}
+
+/* Customer Services */
+.footer-container section:nth-child(3) li{
+    color:#d4d4d4;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.footer-container section:nth-child(3) li:hover{
+    color:#ff6b00;
+}
+
+/* Contact Information */
+.footer-container section:nth-child(4) p{
+    color:#d4d4d4;
+    font-size:13px;
+    line-height:28px;
+    margin-bottom:10px;
+}
+
+/* Payment Icons */
+.payment-icons{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.payment-icons img{
+    width:55px;
+    height:auto;
+    background:#ffffff;
+    padding:4px;
+    border-radius:6px;
+}
+
+/* Copyright */
+footer > p{
+    border-top:1px solid rgba(255,255,255,.15);
+    text-align:center;
+    color:#bdbdbd;
+    padding:18px 0;
+    font-size:15px;
+}

@@ -1,0 +1,124 @@
+/* =========================
+   CONTACT PAGE CSS
+========================= */
+
+/* Contact Hero */
+#contact-hero{
+    background-image:url("../assets/images/contact-hero-banner.jpeg");
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    height:350px;
+    padding:70px 30px;
+    text-align:center;
+}
+
+#contact-hero h1{
+    font-family:"Great Vibes",cursive;
+    font-size:60px;
+    color:#ffffff;
+    margin-bottom:15px;
+}
+
+#contact-hero p{
+    font-size:19px;
+    color:#ffffff;
+    line-height:30px;
+}
+
+/* Contact Section */
+#contact-section{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:40px;
+}
+
+/* Contact Information */
+#contact-section .contact-info{
+    width:40%;
+}
+
+#contact-section h2{
+    font-size:30px;
+    color:#222222;
+    margin-bottom:20px;
+}
+
+#contact-section p{
+    font-size:16px;
+    color:#555555;
+    line-height:28px;
+    margin-bottom:15px;
+}
+
+/* Contact Form */
+#contact-section form{
+    width:55%;
+    padding:30px;
+    background:#ffffff;
+    border:1px solid #eeeeee;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,.10);
+}
+
+#contact-section form label{
+    display:block;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:8px;
+    color:#333333;
+}
+
+#contact-section form input,
+#contact-section form textarea{
+    width:100%;
+    padding:13px;
+    margin-bottom:18px;
+    border:1px solid #dddddd;
+    border-radius:6px;
+    font-size:15px;
+    outline:none;
+}
+
+#contact-section form textarea{
+    height:130px;
+    resize:vertical;
+}
+
+#contact-section form input:focus,
+#contact-section form textarea:focus{
+    border-color:#ff6b00;
+}
+
+/* Submit Button */
+#contact-section form button{
+    width:100%;
+    padding:14px;
+    background:#ff6b00;
+    color:#ffffff;
+    border:none;
+    border-radius:7px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+#contact-section form button:hover{
+    background:#e85e00;
+}
+
+/* Contact Map */
+#contact-map{
+    width:90%;
+    margin:40px auto;
+}
+
+#contact-map iframe{
+    width:100%;
+    height:350px;
+    border:0;
+    border-radius:12px;
+}

@@ -3335,15 +3335,39 @@ cart-item img{
 #shopping-cart tbody tr:hover{
     background:#fffdfb;
 }
+/* Cart Layout */
+.cart-layout{
+    width:92%;
+    margin:40px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:30px;
+}
 
+#shopping-cart{
+    width:68%;
+}
+
+#shopping-cart table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.quantity-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
 /* order summmary */
 #order-summary{
-    width:35%;
+    width:32%;
     background:#ffffff;
     border:1px solid #ececec;
     border-radius:14px;
     padding:24px;
-    height: 385px;
+    height: auto;
 }
 #order-summary h2{
     font-size:20px;
